@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="গ্রামবাংলা বাজার — মুন্সিগঞ্জ ও চট্টগ্রাম থেকে সারা বাংলাদেশে পছন্দের পণ্য খুঁজুন।"
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <title>গ্রামবাংলা বাজার — ঘরের কাছে, সারা দেশে</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23355a3b'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-size='24' fill='white'%3E%E0%A6%97%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="products.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>মুন্সিগঞ্জ ও চট্টগ্রাম থেকে শুরু</span>
+      <span class="announcement-divider">✳</span>
+      <span>সারা বাংলাদেশে পৌঁছে দেওয়ার স্বপ্ন</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="গ্রামবাংলা বাজার হোম">
+        <span class="brand-mark" aria-hidden="true">গ</span>
+        <span class="brand-name">গ্রামবাংলা <b>বাজার</b><small>ঘরের কাছে, সারা দেশে</small></span>
+      </a>
+      <label class="search-box">
+        <span class="sr-only">পণ্য খুঁজুন</span>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" placeholder="আপনি কী খুঁজছেন?" autocomplete="off" />
+        <kbd>⌘ K</kbd>
+      </label>
+      <div class="header-actions">
+        <button class="location-button" id="location-button" type="button" aria-label="ডেলিভারির এলাকা">
+          <span class="location-icon" aria-hidden="true">⌖</span>
+          <span><small>ডেলিভারি হবে</small><b id="location-label">মুন্সিগঞ্জ</b></span>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </button>
+        <button class="cart-button" id="cart-open" type="button" aria-label="কার্ট খুলুন">
+          <span class="cart-icon" aria-hidden="true">♧</span>
+          <span class="cart-label">ব্যাগ</span>
+          <span class="cart-count" id="cart-count">০</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="category-nav" aria-label="পণ্যের বিভাগ">
+      <div class="nav-inner">
+        <button class="nav-link active" data-category="সব পণ্য" type="button">সব পণ্য</button>
+        <button class="nav-link" data-category="কৃষকের বাজার" type="button">কৃষকের বাজার</button>
+        <button class="nav-link" data-category="ঘরের স্বাদ" type="button">ঘরের স্বাদ</button>
+        <button class="nav-link" data-category="হস্তশিল্প" type="button">হস্তশিল্প</button>
+        <button class="nav-link" data-category="নিত্যপ্রয়োজন" type="button">নিত্যপ্রয়োজন</button>
+        <a class="nav-note" href="#our-story"><span aria-hidden="true">✳</span> আমাদের গ্রামের গল্প</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> আমাদের মাটি, আমাদের পণ্য</span>
+          <h1>গ্রামের ভালোবাসা<br />এবার <em>আপনার ঘরে।</em></h1>
+          <p>মুন্সিগঞ্জের মিষ্টি আলু থেকে চট্টগ্রামের পাহাড়ি মধু—খুঁজে নিন বাংলাদেশের মানুষের যত্নে তৈরি পণ্য।</p>
+          <a class="button button-dark" href="#products">পণ্য ঘুরে দেখুন <span aria-hidden="true">↗</span></a>
+          <div class="hero-proof">
+            <span class="proof-icon">✿</span>
+            <span><b>সরাসরি মানুষের কাছ থেকে</b><small>স্থানীয় পণ্য, চেনা গল্প</small></span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="বাংলার সবুজ মাঠের রঙে অনুপ্রাণিত চিত্র" role="img">
+          <div class="hero-image"></div>
+          <div class="hero-sticker"><span>মাটির<br />টানে</span><b>♡</b></div>
+          <div class="hero-caption"><span class="caption-line"></span><span>বাংলার মাঠ থেকে<br /><b>আপনার রান্নাঘরে</b></span></div>
+          <span class="hero-sun" aria-hidden="true"></span>
+        </div>
+        <div class="hero-index"><b>০১</b> <span></span> ০৩</div>
+      </section>
+
+      <section class="trust-strip" aria-label="আমাদের অঙ্গীকার">
+        <div><span class="trust-icon">♧</span><span><b>স্থানীয়ভাবে সংগৃহীত</b><small>আমাদের এলাকার মানুষের কাছ থেকে</small></span></div>
+        <div><span class="trust-icon">♡</span><span><b>যত্নে বাছাই করা</b><small>প্রতিটি পণ্যে মানের খেয়াল</small></span></div>
+        <div><span class="trust-icon">⌖</span><span><b>সহজ ডেলিভারি</b><small>এলাকা অনুযায়ী পৌঁছে দেওয়ার ব্যবস্থা</small></span></div>
+        <div><span class="trust-icon">৳</span><span><b>সহজ পেমেন্ট</b><small>বিকাশ অথবা ক্যাশ অন ডেলিভারি</small></span></div>
+      </section>
+
+      <section class="products-section" id="products">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">আপনার পছন্দের জন্য</span>
+            <h2>ঘরের জন্য <em>বেছে নিন</em></h2>
+          </div>
+          <a href="#products" class="text-link" id="all-products-link">সব পণ্য দেখুন <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="filter-row">
+          <div class="filter-chips" id="filter-chips" aria-label="পণ্য ফিল্টার"></div>
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>⌕</span><h3>এই নামে কিছু খুঁজে পেলাম না</h3><p>অন্য শব্দ দিয়ে খুঁজে দেখুন।</p>
+        </div>
+      </section>
+
+      <section class="story-section" id="our-story">
+        <div class="story-image" role="img" aria-label="বাংলাদেশের গ্রামের সবুজ প্রকৃতির রঙে অনুপ্রাণিত চিত্র"></div>
+        <div class="story-copy">
+          <span class="eyebrow">আমাদের ছোট্ট শুরু</span>
+          <h2>মুন্সিগঞ্জ থেকে<br /><em>চট্টগ্রাম—একসাথে।</em></h2>
+          <p>বাংলার প্রতিটি অঞ্চলের নিজস্ব স্বাদ আর কারিগরি আছে। আমরা শুরু করছি মুন্সিগঞ্জ ও চট্টগ্রাম দিয়ে—স্থানীয় পণ্যকে সারা দেশের মানুষের কাছে পৌঁছে দিতে।</p>
+          <a class="text-link" href="#products">আমাদের পণ্য দেখুন <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="story-decoration" aria-hidden="true">❋</span>
+      </section>
+
+      <section class="newsletter">
+        <div><span class="eyebrow">গ্রামের খবর, আপনার ইনবক্সে</span><h2>ভালো কিছুর সাথে <em>থাকুন।</em></h2></div>
+        <form id="newsletter-form" class="newsletter-form">
+          <label class="sr-only" for="newsletter-email">ইমেইল ঠিকানা</label>
+          <input id="newsletter-email" type="email" placeholder="আপনার ইমেইল ঠিকানা" required />
+          <button type="submit" aria-label="সাবস্ক্রাইব করুন">যোগ দিন <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="newsletter-note" id="newsletter-note">শুধু নতুন পণ্যের খবর। যেকোনো সময় বন্ধ করতে পারবেন।</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#">
+        <span class="brand-mark" aria-hidden="true">গ</span>
+        <span class="brand-name">গ্রামবাংলা <b>বাজার</b><small>ঘরের কাছে, সারা দেশে</small></span>
+      </a>
+      <p>বাংলার মাটির সাথে, মানুষের পাশে।</p>
+      <div class="footer-meta"><span>© ২০২৬ গ্রামবাংলা বাজার</span><span>পেমেন্ট চালু হওয়ার আগে নিরাপদ সার্ভার সংযোগ প্রয়োজন</span></div>
+    </footer>
+
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="আপনার বাজারের ব্যাগ" aria-hidden="true">
+      <div class="drawer-header">
+        <div><span class="eyebrow">আপনার পছন্দ</span><h2>বাজারের ব্যাগ <span id="drawer-count">(০)</span></h2></div>
+        <button class="icon-button" id="cart-close" type="button" aria-label="কার্ট বন্ধ করুন">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><span>♧</span><b>আপনার ব্যাগ এখনো খালি</b><small>পছন্দের পণ্য যোগ করে শুরু করুন।</small></div>
+      <div class="drawer-footer" id="drawer-footer">
+        <div class="subtotal-row"><span>সাবটোটাল</span><b id="subtotal">৳০</b></div>
+        <small>ডেলিভারি খরচ ঠিকানার ভিত্তিতে যোগ হবে।</small>
+        <button class="button button-dark checkout-button" id="checkout-open" type="button">অর্ডার এগিয়ে নিন <span aria-hidden="true">→</span></button>
+        <div class="secure-note"><span aria-hidden="true">♧</span> নিরাপদ পেমেন্ট পার্টনারের মাধ্যমে</div>
+      </div>
+    </aside>
+
+    <dialog class="checkout-dialog" id="checkout-dialog">
+      <form id="checkout-form">
+        <div class="dialog-header">
+          <div><span class="eyebrow">আর মাত্র এক ধাপ</span><h2>ডেলিভারির তথ্য</h2></div>
+          <button class="icon-button" id="checkout-close" type="button" aria-label="বন্ধ করুন">×</button>
+        </div>
+        <div class="checkout-fields">
+          <label>আপনার নাম<input name="name" autocomplete="name" required minlength="2" placeholder="পুরো নাম লিখুন" /></label>
+          <label>মোবাইল নম্বর<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="01[3-9][0-9]{8}" placeholder="01XXXXXXXXX" /></label>
+          <label>ডেলিভারি ঠিকানা<textarea name="address" autocomplete="street-address" required minlength="8" rows="2" placeholder="বাড়ি, রোড, এলাকা"></textarea></label>
+          <label>আপনার জেলা
+            <select name="district" id="district-select" required>
+              <option value="মুন্সিগঞ্জ">মুন্সিগঞ্জ</option>
+              <option value="চট্টগ্রাম">চট্টগ্রাম</option>
+              <option value="অন্যান্য জেলা">অন্যান্য জেলা</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="payment-options">
+          <legend>পেমেন্ট পদ্ধতি</legend>
+          <label class="payment-choice"><input type="radio" name="payment" value="bkash" checked /><span class="bkash-mark">b</span><span><b>বিকাশ</b><small>নিরাপদ পেমেন্ট</small></span><span class="radio-dot"></span></label>
+          <label class="payment-choice"><input type="radio" name="payment" value="cod" /><span class="cod-mark">৳</span><span><b>ক্যাশ অন ডেলিভারি</b><small>পণ্য পেয়ে পেমেন্ট করুন</small></span><span class="radio-dot"></span></label>
+        </fieldset>
+        <p class="checkout-disclaimer"><span aria-hidden="true">ⓘ</span> এটি একটি প্রিভিউ। এখনো কোনো অর্ডার বা পেমেন্ট সম্পন্ন হবে না।</p>
+        <button class="button button-dark checkout-submit" type="submit">অর্ডার নিশ্চিত করুন <span aria-hidden="true">→</span></button>
+        <p class="checkout-message" id="checkout-message" role="status" hidden></p>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
