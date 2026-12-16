@@ -74,7 +74,7 @@ img { display: block; max-width: 100%; }
   position: relative;
 }
 .brand-mark::after { content: ""; position: absolute; width: 6px; height: 6px; right: 3px; top: 2px; background: var(--orange); border-radius: 50%; }
-.brand-name { font-size: 17px; font-weight: 600; line-height: 1.15; white-space: nowrap; }
+.brand-name { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 700; line-height: 1.15; white-space: nowrap; }
 .brand-name b { color: var(--green); font-weight: 700; }
 .brand-name small { display: block; margin-top: 3px; color: var(--muted); font-size: 10px; font-weight: 400; letter-spacing: .04em; }
 
@@ -145,23 +145,10 @@ img { display: block; max-width: 100%; }
 .hero-proof b { font-size: 11px; font-weight: 600; }
 .hero-proof small { margin-top: 2px; color: #8b8e84; font-size: 10px; }
 
-.hero-art { height: 370px; position: relative; border-radius: 46% 46% 3px 3px / 47% 47% 3px 3px; background: #dde4cf; }
-.hero-image { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; background: linear-gradient(180deg, #bccca9 0%, #e6ddbf 58%, #adbd83 100%); }
-.hero-image::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(175deg, transparent 39%, #758c5f 40%, #a5b279 54%, transparent 55%),
-    linear-gradient(166deg, transparent 48%, #6b8556 49%, #c2bd80 67%, transparent 68%),
-    repeating-linear-gradient(175deg, transparent 0 17px, #647c4c33 18px 19px),
-    linear-gradient(180deg, #c8d2b0 0%, #e6ddbf 58%, #adbd83 100%);
-}
-.hero-image::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, #e4e6d025, transparent 70%); }
-.hero-sun { position: absolute; top: 40px; right: 82px; width: 47px; height: 47px; border-radius: 50%; background: #f2d89d; box-shadow: 0 0 45px #f7dfb5aa; }
-.hero-sticker { position: absolute; top: 31px; left: -28px; width: 81px; height: 81px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; color: var(--green-dark); background: #f4eedc; box-shadow: 0 8px 26px #3145291c; font-size: 13px; line-height: 1.2; text-align: center; transform: rotate(-9deg); }
-.hero-sticker b { color: var(--orange); font-size: 15px; }
-.hero-caption { position: absolute; right: -17px; bottom: 40px; display: flex; align-items: center; gap: 10px; color: #fff; font-size: 10px; line-height: 1.55; text-shadow: 0 1px 5px #1d3129aa; }
+.hero-art { height: 370px; overflow: hidden; position: relative; border: 1px solid #d9ded0; border-radius: 4px; background: #d7dfd0; box-shadow: 0 18px 42px #273c2c12; }
+.hero-image { position: absolute; inset: 0; overflow: hidden; }
+.hero-landscape { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
+.hero-caption { position: absolute; right: 17px; bottom: 17px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; color: #fff; background: #1d312966; font-size: 10px; line-height: 1.55; text-shadow: 0 1px 5px #1d3129aa; }
 .hero-caption b { font-size: 12px; }
 .caption-line { width: 28px; height: 1px; background: #f2d89d; }
 .hero-index { position: absolute; bottom: 27px; left: 51%; display: flex; align-items: center; gap: 9px; color: #9a9b91; font: 10px "DM Sans", sans-serif; }
@@ -220,7 +207,8 @@ img { display: block; max-width: 100%; }
 .empty-state p { margin: 5px 0; font-size: 13px; }
 
 .story-section { max-width: 1236px; min-height: 330px; margin: 0 auto 90px; padding: 0 7%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; position: relative; background: #eeeee3; }
-.story-image { height: 268px; position: relative; background: linear-gradient(158deg, transparent 47%, #758961 48% 56%, transparent 57%), linear-gradient(15deg, #8b9b70 0 17%, transparent 18%), linear-gradient(160deg, transparent 64%, #647850 65% 76%, transparent 77%), linear-gradient(180deg, #c9d4b8 0%, #e4dbbd 48%, #a8b68e 100%); }
+.story-image { height: 268px; overflow: hidden; position: relative; background: #d5e0c8; }
+.story-landscape { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
 .story-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #263d2b24, transparent 65%); }
 .story-copy { max-width: 400px; padding: 30px 0; position: relative; z-index: 1; }
 .story-copy h2 { margin: 10px 0 12px; font-size: 31px; }
@@ -364,10 +352,8 @@ img { display: block; max-width: 100%; }
   .hero h1 { margin: 15px 0 10px; font-size: clamp(42px, 12vw, 54px); }
   .hero-copy > p { max-width: 350px; font-size: 12px; }
   .hero-proof { margin-top: 18px; }
-  .hero-art { width: calc(100% - 13px); height: min(67vw, 320px); margin-left: 13px; }
-  .hero-sticker { left: -14px; width: 66px; height: 66px; font-size: 11px; }
-  .hero-caption { right: -6px; bottom: 22px; }
-  .hero-sun { top: 25px; right: 48px; width: 36px; height: 36px; }
+  .hero-art { width: 100%; height: min(67vw, 320px); margin-left: 0; }
+  .hero-caption { right: 10px; bottom: 10px; }
   .hero-index { display: none; }
   .trust-strip { margin: 0 17px; padding: 14px 0; grid-template-columns: 1fr 1fr; gap: 13px 5px; }
   .trust-strip > div { justify-content: flex-start; padding-left: 4px; border-right: 0; }

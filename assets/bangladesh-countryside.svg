@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#a8c4c0"/>
+      <stop offset=".58" stop-color="#e6d9b8"/>
+      <stop offset="1" stop-color="#e7c98f"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#829f8c"/>
+      <stop offset=".55" stop-color="#587965"/>
+      <stop offset="1" stop-color="#496858"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#879565"/>
+      <stop offset="1" stop-color="#526a48"/>
+    </linearGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .11"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <ellipse cx="1080" cy="205" rx="290" ry="78" fill="#f3e7c9" opacity=".22" filter="url(#soft)"/>
+  <ellipse cx="310" cy="130" rx="240" ry="56" fill="#edf0dc" opacity=".2" filter="url(#soft)"/>
+  <circle cx="1095" cy="268" r="52" fill="#f1dba8" opacity=".54" filter="url(#soft)"/>
+  <path d="M0 437q176-72 352-3t350-1q169-76 339 0t399-18v142H0z" fill="#97a486"/>
+  <path d="M0 470q165-70 334-2t354-9q172-73 347-2t405-12v125H0z" fill="#71866d"/>
+  <path d="M0 440q34-30 69-22 26-54 70-35 33-45 78-14 40-48 83-8 39-40 79-2 44-40 84 1 43-42 85-3 46-48 86-5 41-41 79 4 41-42 83-4 43-43 81 4 43-42 83-4 42-45 80 4 34-32 78-14v90H0z" fill="#58715b" opacity=".72"/>
+  <path d="M0 431q24-18 50-6 29-34 61-19 31-37 65-10 34-31 70-1 35-40 72-8 32-30 69 1 31-38 67-8 38-37 70-1 31-38 67-9 37-33 69-2 36-36 73-3 34-29 69 7 31-36 66-8 37-32 74-5 33-32 68-3 29-28 60-10v79H0z" fill="#425d4a" opacity=".57"/>
+  <g fill="none" stroke="#394f40" stroke-width="8" opacity=".25">
+    <path d="M131 435v-65m241 63v-78m228 69v-65m238 75v-77m250 71v-63m207 65v-71"/>
+  </g>
+  <g opacity=".49">
+    <path d="M256 418v-33l38-25 43 25v33z" fill="#c6b58e"/>
+    <path d="m249 390 45-35 49 35-8 8-42-27-36 27z" fill="#625545"/>
+    <path d="M265 400h13v18h-13zm42 0h18v18h-18z" fill="#5a5141"/>
+  </g>
+  <path d="M0 506q198-54 390 4t383-9q204-55 405-1t262-4v151H0z" fill="#889660"/>
+  <path d="M0 561q206-38 415 13t413-3q219-48 402 1t210-4v139H0z" fill="#6c8050"/>
+  <path d="M0 618q239-35 482 15t478-8q246-45 480 6v112H0z" fill="url(#field)"/>
+  <g fill="none" stroke="#c3bb81" stroke-width="2" opacity=".27">
+    <path d="M-50 572q135-23 268 6t263 9q160-35 302-9t255 10q144-31 432-2"/>
+    <path d="M-50 613q176-27 316 10t271 5q174-34 310-5t271 8q157-27 389-1"/>
+    <path d="M-50 660q214-34 392 12t334 2q209-38 371 3t393 1"/>
+  </g>
+  <path d="M0 699q192-42 380 3t381 3q212-43 408 2t271-2v195H0z" fill="url(#water)"/>
+  <g fill="none" stroke="#c2cbb0" stroke-linecap="round" opacity=".25">
+    <path d="M37 748q114-16 219-2m121 28q144-14 239 4m126-33q133-17 248 2m99 28q116-13 215 4" stroke-width="5"/>
+    <path d="M-8 809q108-12 186 1m217 19q107-13 207 1m308-30q95-15 194 0m126 25q104-13 218 2" stroke-width="3"/>
+    <path d="M77 864q101-10 167 2m281-17q106-12 177 2m266 11q118-17 209-1" stroke-width="2"/>
+  </g>
+  <g fill="#526b4c" opacity=".8">
+    <path d="M70 718q12-69 27-102 8 44 2 105zm31 2q34-70 60-91-12 51-47 97zm-51 8q-8-62-1-96 25 43 23 98z"/>
+    <path d="M1285 718q12-68 29-101 8 47 0 105zm30 1q34-68 60-89-12 49-47 96zm-50 8q-8-61-1-94 24 42 23 96z"/>
+  </g>
+  <g transform="translate(845 747)" opacity=".76">
+    <path d="M0 17q84-8 172 0-22 28-82 31Q30 45 0 17z" fill="#403f35"/>
+    <path d="M79 14v-26" stroke="#4d493b" stroke-width="4"/>
+    <path d="M66-4q10-8 20 0l-4 14H69z" fill="#b9a887"/>
+    <path d="M122 9l-33 37" stroke="#4d493b" stroke-width="3"/>
+  </g>
+  <rect width="1440" height="900" filter="url(#grain)" opacity=".2"/>
+</svg>

@@ -1,4 +1,4 @@
-# গ্রামবাংলা বাজার
+# Bazar.com
 
 A Bangla-first, responsive storefront prototype for a Bangladesh marketplace starting in Munshiganj and Chattogram.
 
